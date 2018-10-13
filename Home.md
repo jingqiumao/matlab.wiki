@@ -3,3 +3,19 @@ Welcome to the matlab wiki!
 1. TOC
 
 It is a lot of pain to deal with CSV files from TOC analyzer, largely due to the fact that GE coded their CSV file with UTF16LE (Matlab does not like it).
+
+In mergeTOC.m, I included a nice function which can sort out all file names, to allow chronicle merging. 
+
+2. Pandora
+
+L3a
+deal with files in each day, then merge them into one big file.
+
+L3b
+deal with the file sent out by Joe.
+
+3. LWCC
+
+4. MOUDI
+
+5. NCORE data
