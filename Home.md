@@ -19,3 +19,7 @@ deal with the file sent out by Joe.
 4. MOUDI
 
 5. NCORE data
+One has to download data from EPA site:
+https://aqs.epa.gov/aqsweb/documents/data_mart_welcome.html
+https://aqs.epa.gov/api
+
