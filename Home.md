@@ -1,4 +1,9 @@
-Welcome to the matlab wiki!
+Notes:
+
+After Matlab 2016, they start to allow putting functions in the same m file, which is great.
+
+Matlab still sucks on plotting log scale bar plots. You just cannot define upper and lower bounds for each bar.
+
 
 1. TOC
 
