@@ -15,8 +15,10 @@ L3b
 deal with the file sent out by Joe.
 
 3. LWCC
+plot absorbance spectrum
 
 4. MOUDI
+plot log distribution of aerosols
 
 5. NCORE data
 One has to download data from EPA site:
